@@ -348,4 +348,16 @@ body.red-bg {
     max-width: 360px;   /* keeps text compact */
 }
 
+/* ================================
+   PRE-CERT ARTICLE IMAGES
+   ================================ */
+
+.paragraph-art {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 20px auto;
+}
+
 
