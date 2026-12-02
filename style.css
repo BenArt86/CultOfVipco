@@ -360,4 +360,55 @@ body.red-bg {
     margin: 20px auto;
 }
 
+/* CONTACT FORM */
+
+.home-box form {
+    text-align: left;
+}
+
+.home-box form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.home-box form input,
+.home-box form textarea {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    border: 1px solid #660000;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.home-box form textarea {
+    resize: vertical;
+}
+
+.home-box form button {
+    background: #990000;
+    color: white;
+    border: 1px solid black;
+    padding: 10px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.home-box form button:hover {
+    background: #E72421;
+}
+
+/* =================================
+   ARTICLE SECTION SUBHEADINGS
+   ================================= */
+
+.article-subheading {
+    font-size: 18px;
+    font-weight: bold;
+    color: #990000;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+
 
