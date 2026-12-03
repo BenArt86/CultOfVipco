@@ -413,4 +413,11 @@ body.red-bg {
     margin-bottom: 10px;
 }
 
+/* =================================
+   MAIN PAGE CONTENT WIDTH
+   ================================= */
+
+.main-columns > .home-box {
+    width: 560px;
+}
 
