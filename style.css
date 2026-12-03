@@ -187,7 +187,7 @@ body.red-bg {
    ================================ */
 
 .category-img {
-    width: 200px;
+    width: 196px;
     height: 45px; /* adjust if your skull images are taller */
     display: block;
     margin-bottom: 1px;
@@ -204,6 +204,8 @@ body.red-bg {
 .cult-btn     { background-image: url("images/cultred.jpg"); }
 .vault-btn    { background-image: url("images/vaultred.jpg"); }
 .screamtime-btn { background-image: url("images/screamtimered.jpg"); }
+.screaming-btn { background-image: url("images/screamred.jpg"); }
+.present-btn   { background-image: url("images/presentred.jpg"); }
 .danish-btn   { background-image: url("images/danishred.jpg"); }
 .sample-btn   { background-image: url("images/samplered.jpg"); }
 .ex-btn       { background-image: url("images/exred.jpg"); }
@@ -219,6 +221,8 @@ body.red-bg {
 .cult-btn:hover     { background-image: url("images/cultyellow.jpg"); }
 .vault-btn:hover    { background-image: url("images/vaultyellow.jpg"); }
 .screamtime-btn:hover { background-image: url("images/screamtimeyellow.jpg"); }
+.screaming-btn:hover { background-image: url("images/screamyellow.jpg"); }
+.present-btn:hover   { background-image: url("images/presentyellow.jpg"); }
 .danish-btn:hover   { background-image: url("images/danishyellow.jpg"); }
 .sample-btn:hover   { background-image: url("images/sampleyellow.jpg"); }
 .ex-btn:hover       { background-image: url("images/exyellow.jpg"); }
