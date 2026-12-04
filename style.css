@@ -425,3 +425,22 @@ body.red-bg {
     width: 560px;
 }
 
+
+/* SUPPORTERS PAGE - MEMBERSHIP CARD SIZE FIX */
+
+.home-box .supporter-card {
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.home-box .supporter-card img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+
